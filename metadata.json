@@ -1,0 +1,6 @@
+{
+  "name": "LOVE TRAVEL 3D",
+  "description": "A romantic 3D multiplayer open-world adventure across the historic and modern cities of Uzbekistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
